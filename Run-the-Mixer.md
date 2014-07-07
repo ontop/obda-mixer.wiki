@@ -15,6 +15,7 @@ USAGE: java -jar mixer.jar [OPTIONS]
 CONFIGURATION OPTIONS
 
 --res               <string>                                               (default: src/main/resources)Location of the resources directory
+
 Mixer OPTIONS
 
 --runs              <int>               [1 -- 2147483647]                  (default: 50)       Number of query mix runs.
