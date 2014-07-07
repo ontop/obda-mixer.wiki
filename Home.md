@@ -64,10 +64,7 @@ For example, the method "_executeQuery()_" is realized in -ontop- through the fo
 		try {
 			if(conn == null) conn = new QuestOWLConnection(reasoner.getQuestInstance().getConnection());
 			QuestOWLStatement st = conn.createStatement();
-			rs = st.executeTuple(query);
-			this.rewritingTime = st.getQuestStatement().getRewritingTime();
-			this.unfoldingTime = st.getQuestStatement().getUnfoldingTime();
-			
+			rs = st.executeTuple(query);			
 		} catch (OBDAException | OWLException e) {
 			e.printStackTrace();
 		} 
