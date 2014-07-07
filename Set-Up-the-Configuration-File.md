@@ -10,6 +10,8 @@ queries-dir src/main/resources
 log-path src/main/resources
 ~~~~~~~
 
+**Legenda:**
+
 * **db-url**: URL of the database that the mixer should use for extracting values in order to fill the [query templates](Query Templates)
 * **db-username**: Username for accessing the database
 * **db-pwd**: Password for accessing the database
