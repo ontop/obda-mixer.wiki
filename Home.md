@@ -34,8 +34,8 @@ Other systems can be tested if they provide a Java interface for query answering
   <version>0.0.1-SNAPSHOT</version>
   
   <dependencies>
-  	<!-- Dependency to the mixer-interface -->
-        <dependency>
+	<!-- Dependency to the mixer-interface -->
+	<dependency>
   		<artifactId>mixer-interface</artifactId>
   		<groupId>it.unibz.inf.mixer</groupId>
   		<version>0.0.1-SNAPSHOT</version>
