@@ -1,4 +1,4 @@
-The configuration file provides various information like the location of the mapping file, or the desired path for logging. It comes in CSV format.
+The configuration file (_configuration.conf_) provides various information like the location of the mapping file, or the desired path for logging. It comes in CSV format.
 
 ~~~~~~~
 db-url 10.7.20.39:3306/npd
@@ -10,7 +10,7 @@ queries-dir src/main/resources
 log-path src/main/resources
 ~~~~~~~
 
-* **db-url**: Contains the url of the database that the mixer should use for extracting values in order to fill the [query templates](Query Templates)
+* **db-url**: URL of the database that the mixer should use for extracting values in order to fill the [query templates](Query Templates)
 * **db-username**: Username for accessing the database
 * **db-pwd**: Password for accessing the database
 * **mappings-file**: Path to the mapping file
