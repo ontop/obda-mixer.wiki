@@ -5,6 +5,14 @@ From the mixer directory, call
 ./build.sh
 ~~~~~~~~~~
 
+If you do not have a UNIX shell, then manually do what prescribed in build.sh, that is
+
+~~~~~~~~
+mvn -Dmaven.test.skip=true install
+cd mixer-distribution/
+mvn assembly:single
+~~~~~~~~
+
 ## Configuration
 In order to run the Mixer, a number of parameters need to be passed through a [configuration file](Set Up the Configuration File).
 
