@@ -15,6 +15,6 @@ In order to test -ontop- you need to instantiate the Mixer with a MixerOntop obj
 		mixer = new MixerOntop(configuration);
 ~~~~~~~~
 
-## How to Test Other OBDA Systems
+Then, you need to set up the [configuration file](Set Up the Configuration File).
 
 TODO
