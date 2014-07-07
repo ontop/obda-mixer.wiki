@@ -10,10 +10,10 @@ Mixer is an abstract class, providing certain abstract methods to override. The 
 
 In order to test -ontop- you need to instantiate the Mixer with a MixerOntop object in the constructor of the MixerMain class, e.g.
 
--------
+~~~~~~~~
 /** Modify this line in order to test other systems **/
 		mixer = new MixerOntop(configuration);
--------
+~~~~~~~~
 
 ## How to Test Other OBDA Systems
 
