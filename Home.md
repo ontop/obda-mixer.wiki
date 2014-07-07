@@ -6,9 +6,14 @@ The mixer is a [maven](http://maven.apache.org/) project born with the intent of
 
 Mixer is an abstract class, providing certain abstract methods to override. The implementations of these methods depends on the OBDA system under test. At the moment, we implemented the methods for testing -ontop-. In order to keep the structure clean, implementations are organized in maven modules.
 
-## How to Test Ontop
+## How to Test -ontop-
 
-TODO
+In order to test -ontop- you need to instantiate the Mixer with a MixerOntop object in the constructor of the MixerMain class, e.g.
+
+-------
+/** Modify this line in order to test other systems **/
+		mixer = new MixerOntop(configuration);
+-------
 
 ## How to Test Other OBDA Systems
 
