@@ -71,6 +71,50 @@ For example, the method "_executeQuery()_" is realized in -ontop- through the fo
 		return rs;
 	}
 ~~~~~~~  
+**Third Step: Add your OBDA System to the Options**
+
+As first thing you need to enrich the set of values allowed for the --obda option. This is done by modifying a single line in the MixerMain class. For example:
+
+~~~~~~~~~~~~~~
+// Command-line option deciding which Mixer implementation should be used
+	private StringOptionWithRange optOBDASystem = new StringOptionWithRange("--obda", "The OBDA system under test", "Mixer", "ontop", new StringRange("[ontop]"));
+~~~~~~~~~~~~~~
+
+becomes
+
+~~~~~~~~~~~~~~~~~~
+// Command-line option deciding which Mixer implementation should be used
+	private StringOptionWithRange optOBDASystem = new StringOptionWithRange("--obda", "The OBDA system under test", "Mixer", "ontop", new StringRange("[ontop,my_obda_system]"));
+~~~~~~~~~~~~~~~~~~
+
+The next step is to tell the Mixer what concrete class corresponds to the freshly added option "_--obda=my_obda_system". For example, if the implementation of the _Mixer_ class is called _MixerMyOBDA_, then the method
+
+~~~~~~~~~~~~
+	/** Modify this method to add other systems **/
+	private void instantiateMixer(Conf configuration) {
+		String system = optOBDASystem.getValue();
+		
+		if( system.equals("ontop") ){
+			mixer = new MixerOntop(configuration);
+		}		
+	}
+~~~~~~~~~~~~
+
+should be changed in
+
+~~~~~~~~~~~~
+	/** Modify this method to add other systems **/
+	private void instantiateMixer(Conf configuration) {
+		String system = optOBDASystem.getValue();
+		
+		if( system.equals("ontop") ){
+			mixer = new MixerOntop(configuration);
+		}
+		else if( system.equals("my_obda_system") ){
+			mixer = new MixerMyOBDA(configuration);
+		}
+	}
+~~~~~~~~~~~~
 
 ## Configuration
 In order to run the Mixer, a number of parameters need to be passed through a [configuration file](Set Up the Configuration File).
