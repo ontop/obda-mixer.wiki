@@ -87,7 +87,7 @@ becomes
 	private StringOptionWithRange optOBDASystem = new StringOptionWithRange("--obda", "The OBDA system under test", "Mixer", "ontop", new StringRange("[ontop,my_obda_system]"));
 ~~~~~~~~~~~~~~~~~~
 
-The next step is to tell the Mixer what concrete class corresponds to the freshly added option "_--obda=my_obda_system". For example, if the implementation of the _Mixer_ class is called _MixerMyOBDA_, then the method
+The next step is to tell the Mixer what concrete class corresponds to the freshly added option "_--obda=my_obda_system_". For example, if the implementation of the _Mixer_ class is called _MixerMyOBDA_, then the method
 
 ~~~~~~~~~~~~
 	/** Modify this method to add other systems **/
