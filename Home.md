@@ -4,7 +4,7 @@ The mixer is a [maven](http://maven.apache.org/) project born with the intent of
 
 ## Structure
 
-Mixer is an abstract class, providing certain abstract methods to override. The implementations of these methods depends on the OBDA system under test. At the moment, we implemented the methods for testing -ontop-. In order to keep the structure clean, implementations are organized in maven modules.
+_Mixer_ is an abstract class contained in the project _mixer-interface_, providing certain abstract methods to override. The implementations of these methods depends on the OBDA system under test. At the moment, we implemented the methods for testing -ontop-. In order to keep the structure clean, implementations are organized in maven modules.
 
 ## Instantiate the Mixer
 ### Instantiate the Mixer with Ontop
@@ -21,7 +21,7 @@ At the moment, ontop is the only value allowed for the --obda option. In the fol
 
 **First Step: Create a new Maven Module**
 
-Other systems can be tested if they provide a Java interface for query answering. At the best of our knowledge, this is true for a number of OBDA systems different from -ontop-. The first step is to create a maven module, and to add a dependency to the _mixer-interface_ project in order to allow inheritance from the class _Mixer_. As an example, we report the pom file of the maven module _mixer-ontop_, containing the concrete class that implements the methods in Mixer through -ontop- API calls
+Other systems can be tested if they provide a Java interface for query answering. At the best of our knowledge, this is true for a number of OBDA systems different from -ontop-. The first step is to create a maven module, and to add a dependency to the _mixer-interface_ project in order to allow inheritance from the class _Mixer_. As an example, we report the pom file of the maven module _mixer-ontop_, containing the concrete class that implements the methods in class _Mixer_ through -ontop- API calls
 
 ~~~~~~~~
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -73,7 +73,7 @@ For example, the method "_Mixer.executeQuery()_" is realized in -ontop- through 
 ~~~~~~~  
 **Third Step: Add your OBDA System to the Options**
 
-As first thing you need to enrich the set of values allowed for the --obda option. This is done by modifying a single line in the MixerMain class. For example:
+You need to enrich the set of values allowed for the --obda option. This is done by modifying a single line in the _MixerMain_ class, contained in the _mixer-main_ project. For example:
 
 ~~~~~~~~~~~~~~
 // Command-line option deciding which Mixer implementation should be used
@@ -100,7 +100,7 @@ The next step is to tell the Mixer what concrete class corresponds to the freshl
 	}
 ~~~~~~~~~~~~
 
-should be changed in
+contained in class _MixerMain_ should be changed in
 
 ~~~~~~~~~~~~
 	/** Modify this method to add other systems **/
