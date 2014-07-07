@@ -19,6 +19,8 @@ At the moment, ontop is the only value allowed for the --obda option. In the fol
 
 ### Instantiate the Mixer with Another OBDA System
 
+1. **Create a new Maven Module**
+
 Other systems can be tested if they provide a Java interface for query answering. At the best of our knowledge, this is true for a number of OBDA systems different from -ontop-. The first step is to create a maven module, and to add a dependency to the _mixer-interface_ project in order to allow inheritance from the class _Mixer_. As an example, we report the pom file of the maven module _mixer-ontop_, containing the concrete class that implements the methods in Mixer through -ontop- API calls
 
 ~~~~~~~~
@@ -50,6 +52,8 @@ Other systems can be tested if they provide a Java interface for query answering
   </dependencies>
 </project>
 ~~~~~~~~
+
+2. 
 
 ## Configuration
 In order to run the Mixer, a number of parameters need to be passed through a [configuration file](Set Up the Configuration File).
