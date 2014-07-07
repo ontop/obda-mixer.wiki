@@ -53,7 +53,7 @@ Other systems can be tested if they provide a Java interface for query answering
 </project>
 ~~~~~~~~
 
-**Second Step: Provide Implementations to the Public Interface of _Mixer_
+**Second Step: Provide Implementations to the Public Interface of _Mixer_**
 
 For example, the method "_executeQuery()_" is realized in -ontop- through the following API calls
 
