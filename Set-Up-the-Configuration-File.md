@@ -15,5 +15,5 @@ log-path src/main/resources
 * **db-pwd**: Password for accessing the database
 * **mappings-file**: Path to the mapping file
 * **owl-file**: Path to the file containing the ontology
-* **queries-dir**: Location of the directory containing the query templates (Templates) and the relative configuration files (TemplatesConf) instructing how values should be picked from the database in order to instantiate each template into a valid SPARQL query
+* **queries-dir**: Location of the directory containing the query templates (_Templates_ folder) and the relative configuration files (_TemplatesConf_ folder) instructing how values should be picked from the database in order to instantiate each template into a valid SPARQL query
 * **log-path** *: Path where the mixer will write the results of the tests (MixerStats.txt)
