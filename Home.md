@@ -6,15 +6,51 @@ The mixer is a [maven](http://maven.apache.org/) project born with the intent of
 
 Mixer is an abstract class, providing certain abstract methods to override. The implementations of these methods depends on the OBDA system under test. At the moment, we implemented the methods for testing -ontop-. In order to keep the structure clean, implementations are organized in maven modules.
 
-## How to Test -ontop-
+## Instantiate the Mixer
+### Instantiate the Mixer with Ontop
 
-In order to test -ontop- you need to instantiate the Mixer with a MixerOntop object in the constructor of the MixerMain class, e.g.
+In order to test -ontop- you need to run with the following parameter
 
 ~~~~~~~~
-/** Modify this line in order to test other systems **/
-		mixer = new MixerOntop(configuration);
+--obda=ontop
 ~~~~~~~~
 
-Then, you need to set up the [configuration file](Set Up the Configuration File).
+At the moment, ontop is the only value allowed for the --obda option. In the following we explain how to add other options in order to test your favourite OBDA system.
 
-TODO
+### Instantiate the Mixer with Another OBDA System
+
+Other systems can be tested if they provide a Java interface for query answering. At the best of our knowledge, this is true for a number of OBDA systems different from -ontop-. The first step is to create a maven module, and to add a dependency to the _mixer-interface_ project in order to allow inheritance from the class Mixer. As an example, we report the pom file of the maven module _mixer-ontop_, containing the concrete class that implements the methods in Mixer through -ontop- API calls
+
+~~~~~~~~
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>it.unibz.inf.mixer</groupId>
+    <artifactId>mixer</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+  </parent>
+  <artifactId>mixer-ontop</artifactId>
+  <groupId>it.unibz.inf.mixer</groupId>	
+  <version>0.0.1-SNAPSHOT</version>
+  
+  <dependencies>
+  	<!-- Dependency to the mixer-interface -->
+        <dependency>
+  		<artifactId>mixer-interface</artifactId>
+  		<groupId>it.unibz.inf.mixer</groupId>
+  		<version>0.0.1-SNAPSHOT</version>
+  	</dependency>
+  	
+  	<!-- ONTOP -->
+	<dependency>
+		<groupId>it.unibz.inf.ontop</groupId>
+		<artifactId>ontop-quest-owlapi3</artifactId>
+		<version>1.11.0</version>
+	</dependency>
+  </dependencies>
+</project>
+~~~~~~~~
+
+## Configuration
+In order to run the Mixer, a number of parameters need to be passed through a [configuration file](Set Up the Configuration File).
+
