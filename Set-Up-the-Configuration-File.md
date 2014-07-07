@@ -1,4 +1,4 @@
-The configuration file (_configuration.conf_) provides various information like the location of the mapping file, or the desired path for logging. It comes in CSV format.
+The configuration file (_configuration.conf_) provides various information like the location of the mappings file, or the desired path for logging. It comes in CSV format.
 
 ~~~~~~~
 db-url 10.7.20.39:3306/npd
