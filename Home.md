@@ -47,7 +47,7 @@ Other systems can be tested if they provide a Java interface for query answering
 	<dependency>
 		<groupId>it.unibz.inf.ontop</groupId>
 		<artifactId>ontop-quest-owlapi3</artifactId>
-		<version>1.11.0</version>
+		<version>1.13.1-BENCHMARK</version>
 	</dependency>
   </dependencies>
 </project>
