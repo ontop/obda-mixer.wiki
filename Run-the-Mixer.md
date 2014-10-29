@@ -23,3 +23,10 @@ The compiled jars can be found in
 In order to run the Mixer, a number of parameters need to be passed through a [configuration file](Set Up the Configuration File).
 
 Additionally to the configuration file, Mixer accepts a number of [command line parameters](Command Line Options). 
+
+## First Run
+In order to get a view of the available command-line parameters, run it with the help option:
+
+~~~~~
+--help-verbose
+~~~~~
