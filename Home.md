@@ -16,4 +16,4 @@ feature/benchmark
 
 The version always corresponds to the last release of -ontop- (currently, 1.13.1) decorated with APIs for statistics collection.
 
-You are now ready to [run the mixer](Run the Mixer).
+You are now ready to [build and run the mixer](Build and Run the Mixer).
