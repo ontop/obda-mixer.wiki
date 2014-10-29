@@ -6,8 +6,7 @@ The mixer is a [maven](http://maven.apache.org/) project born with the intent of
 
 _Mixer_ is an abstract class contained in the project _mixer-interface_, providing certain abstract methods to override. The implementations of these methods depends on the OBDA system under test. At the moment, we implemented the methods for testing -ontop-. In order to keep the structure clean, implementations are organized in maven modules.
 
-## Instantiate the Mixer
-### First Steps
+## First Steps
 
 The first thing that you need to do, in order to build *Mixer*, is to download the version of -ontop- provided with APIs for statistics collection. This special version is in the git branch 
 
