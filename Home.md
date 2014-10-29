@@ -9,7 +9,7 @@ _Mixer_ is an abstract class contained in the project _mixer-interface_, providi
 ## Instantiate the Mixer
 ### First Steps
 
-The first thing that you need to do, in order to build *Mixer*, is to download the version of -ontop- provided with APIs for statistics collection. This special version is in the ontop branch 
+The first thing that you need to do, in order to build *Mixer*, is to download the version of -ontop- provided with APIs for statistics collection. This special version is in the git branch 
 
 ~~~~~~
 feature/benchmark
