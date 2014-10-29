@@ -97,7 +97,7 @@ contained in class _MixerMain_ should be changed in
 	}
 ~~~~~~~~~~~~
 
-After [setting up Mixer for a run](https://github.com/ontop/obda-mixer/wiki/Run-the-Mixer), run it with the option
+After [setting up Mixer for a run](Build and Run the Mixer), run it with the option
 
 ~~~~~~
 --obda=my_obda_system
