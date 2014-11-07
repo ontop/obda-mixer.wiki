@@ -5,3 +5,6 @@ The mixer is a [maven](http://maven.apache.org/) project born with the intent of
 ## Structure
 
 _Mixer_ is an abstract class contained in the project _mixer-interface_, providing certain abstract methods to override. The implementations of these methods depends on the OBDA system under test. At the moment, we implemented the methods for testing -ontop-. In order to keep the structure clean, implementations are organized in maven modules.
+
+## First Steps
+
