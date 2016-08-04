@@ -12,10 +12,10 @@ log-path src/main/resources
 
 **Legenda:**
 
-* **db-url**: URL of the database that the mixer should use for extracting values in order to fill the [query templates](Query Templates)
+* **db-url**: URL of the database that the mixer should use for extracting values in order to fill the [SPARQL Templates](SPARQL Templates Syntax (v 1.1.0))
 * **db-username**: Username for accessing the database
 * **db-pwd**: Password for accessing the database
 * **mappings-file**: Path to the mapping file
 * **owl-file**: Path to the file containing the ontology
-* **queries-dir**: Location of the directory containing the SPARQL templates (_Templates_ folder). For more information see [query templates](Query Templates Syntax (v 1.1.0)).
+* **queries-dir**: Location of the directory containing the SPARQL templates (_Templates_ folder). For more information see [SPARQL Templates](SPARQL Templates Syntax (v 1.1.0)).
 * **log-path** *: Path where the mixer will write the results of the tests (_MixerStats.txt_)
