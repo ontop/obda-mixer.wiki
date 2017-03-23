@@ -8,4 +8,4 @@ _Mixer_ is an abstract class contained in the project _mixer-interface_, providi
 
 ## First Steps
 
-See [Build and Run the Mixer](Build and Run the Mixer).
+See [[Build and Run the Mixer]].
