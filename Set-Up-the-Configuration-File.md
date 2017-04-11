@@ -19,5 +19,5 @@ driver-class com.mysql.jdbc.Driver
 * **mappings-file**: Path to the mapping file
 * **owl-file**: Path to the file containing the ontology
 * **queries-dir**: Location of the directory containing the SPARQL templates (_Templates_ folder). For more information see [SPARQL Templates](SPARQL Templates Syntax (v 1.1.0)).
-* **log-path** *: Path where the mixer will write the results of the tests (_MixerStats.txt_)
-* **driver-class** *: Database driver class
+* **log-path**: Path where the mixer will write the results of the tests (_MixerStats.txt_)
+* **driver-class**: Database driver class
