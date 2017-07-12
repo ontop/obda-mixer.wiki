@@ -1,4 +1,4 @@
-## The Mixer
+## The Mixer [BEING EDITED. TEMPORARY VERSION]
 
 The mixer is a [maven](http://maven.apache.org/) project born with the intent of testing OBDA systems. It operates in three modes:
 
